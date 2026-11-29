@@ -34,6 +34,7 @@
 103.bundle-ether32.lssmbbbp-msn002.bluewin.ch
 103.bundle-ether32.zhbmbbbp-msn002.bluewin.ch
 103q.bundle-ether32.zhbmbbbp-msn002.bluewin.ch
+104-92e.cust.bluewin.ch
 104k.gigabitethernet0-0-0.tpwl-zhb-dhcp01.bluewin.ch
 105-92q.cust.bluewin.ch
 105k.gigabitethernet0-0-0.tpwl-zhb-dhcp99.bluewin.ch
@@ -75,6 +76,7 @@
 1102u.port-channel160.zhbdz02p-rtdi02.bluewin.ch
 1103.bundle-ether160.lssmbbbp-msn001.bluewin.ch
 1103.bundle-ether160.zhbmbbbp-msn001.bluewin.ch
+1103u.port-channel160.lssdz00p-rtdi02.bluewin.ch
 1103u.port-channel160.zhbdz02p-rtdi01.bluewin.ch
 1103u.port-channel160.zhbdz02p-rtdi02.bluewin.ch
 1104.bundle-ether160.lssmbbbp-msn002.bluewin.ch
@@ -147,6 +149,7 @@
 1187.eth-trunk20.zhbmb00p-cgn001.bluewin.ch
 1187.eth-trunk20.zhbmb00p-cgn002.bluewin.ch
 1187i.bundle-ether20.zhbmbbbp-msn002.bluewin.ch
+1187i.eth-trunk20.lssmb00p-cgn001.bluewin.ch
 1187k.eth-trunk20.lssmb00p-cgn002.bluewin.ch
 1187k.eth-trunk20.zhbmb00p-cgn002.bluewin.ch
 1199.zhbic20p-ipn002.bluewin.ch
@@ -256,8 +259,10 @@
 1771.port-channel2.zhbms60p-risg04.bluewin.ch
 1771.port-channel2.zhbms60p-risg05.bluewin.ch
 1771.port-channel2.zhbms60p-risg06.bluewin.ch
+1771g.port-channel2.lssms00p-risg03.bluewin.ch
 1771g.port-channel2.lssms00p-risg04.bluewin.ch
 1771g.port-channel2.lssms00p-risg06.bluewin.ch
+1771g.port-channel2.zhbms60p-risg03.bluewin.ch
 1771g.port-channel2.zhbms60p-risg04.bluewin.ch
 1771g.port-channel2.zhbms60p-risg06.bluewin.ch
 1771i.port-channel2.zhbms60p-risg01.bluewin.ch
@@ -267,6 +272,7 @@
 1771k.bundle-ether1991.zhbmbbbp-msn001.bluewin.ch
 1771k.bundle-ether2011.tmsb-zhb-acc001.bluewin.ch
 1771k.bundle-ether2011.zhbmbbbp-msn001.bluewin.ch
+1771k.bundle-ether2021.tmsb-zhb-acc002.bluewin.ch
 1771k.bundle-ether2031.tmsb-zhb-acc003.bluewin.ch
 1771k.bundle-ether2041.zhbmbbbp-msn001.bluewin.ch
 1771k.port-channel1.lssms00p-risg05.bluewin.ch
@@ -387,6 +393,7 @@
 1772w.bundle-ether1992.zhbmbbbp-msn002.bluewin.ch
 1772w.port-channel1.lssms00p-risg02.bluewin.ch
 1773m.eth-trunk20.lssmb00p-cgn002.bluewin.ch
+1773m.eth-trunk20.zhbmb00p-cgn001.bluewin.ch
 1773m.eth-trunk20.zhbmb00p-cgn002.bluewin.ch
 1773s.bundle-ether20.lssmbbbp-msn002.bluewin.ch
 1773s.bundle-ether20.zhbmbbbp-msn001.bluewin.ch
@@ -442,9 +449,11 @@
 1775w.bundle-ether2021.tmsb-zhb-acc002.bluewin.ch
 1775w.bundle-ether2021.zhbmbbbp-msn001.bluewin.ch
 1775w.bundle-ether2022.lssmbbbp-msn002.bluewin.ch
+1775w.bundle-ether2022.tmsb-zhb-acc002.bluewin.ch
 1775w.bundle-ether2022.zhbmbbbp-msn002.bluewin.ch
 1775w.bundle-ether2031.lssmbbbp-msn001.bluewin.ch
 1775w.bundle-ether2031.tmsb-lss-acc003.bluewin.ch
+1775w.bundle-ether2032.lssmbbbp-msn002.bluewin.ch
 1775w.bundle-ether2032.tmsb-lss-acc003.bluewin.ch
 1775w.bundle-ether2032.zhbmbbbp-msn002.bluewin.ch
 1775w.bundle-ether2042.tmsb-zhb-acc004.bluewin.ch
@@ -523,6 +532,7 @@
 1779w.bundle-ether1012.lssmbbbp-msn002.bluewin.ch
 1779w.bundle-ether1012.zhbmbbbp-msn002.bluewin.ch
 1779w.bundle-ether1022.lssmbbbp-msn002.bluewin.ch
+1779w.bundle-ether1031.zhbmbbbp-msn001.bluewin.ch
 1779w.bundle-ether1032.lssmbbbp-msn002.bluewin.ch
 1779w.bundle-ether1051.lssmbbbp-msn001.bluewin.ch
 1779w.bundle-ether1051.zhbmbbbp-msn001.bluewin.ch
@@ -533,10 +543,12 @@
 1779w.bundle-ether1992.zhbmbbbp-msn002.bluewin.ch
 177dhcp-181sn002.bluewin.ch
 177dhcp-181sn002q.bluewin.ch
+177f2.bluewin.ch
 178-n001.bluewin.ch
 178-n001y.bluewin.ch
 1780.bundle-ether20.lssmbbbp-msn001.bluewin.ch
 1780m.eth-trunk20.lssmb00p-cgn002.bluewin.ch
+1780m.eth-trunk20.zhbmb00p-cgn001.bluewin.ch
 1780m.eth-trunk20.zhbmb00p-cgn002.bluewin.ch
 1780s.bundle-ether20.zhbmbbbp-msn002.bluewin.ch
 1780s.eth-trunk20.lssmb00p-cgn001.bluewin.ch
@@ -556,6 +568,7 @@
 1783m.bundle-ether20.lssmbbbp-msn001.bluewin.ch
 1783m.eth-trunk20.lssmb00p-cgn002.bluewin.ch
 1783m.eth-trunk20.zhbmb00p-cgn001.bluewin.ch
+1783s.eth-trunk20.lssmb00p-cgn001.bluewin.ch
 1784.bundle-ether20.lssmbbbp-msn001.bluewin.ch
 1784.bundle-ether20.lssmbbbp-msn002.bluewin.ch
 1784.bundle-ether20.zhbmbbbp-msn001.bluewin.ch
@@ -754,6 +767,8 @@ anycast.staging.bluewin.ch
 anycasts.staging.bluewin.ch
 apps.bluewin.ch
 arbutuso.login-test.bluewin.ch
+archive.bluewin.ch
+archives.bluewin.ch
 arjan.homepage.bluewin.ch
 aromanens.homepage.bluewin.ch
 atticq.login-test.bluewin.ch
@@ -774,6 +789,7 @@ bbw.ip-plus.bluewin.ch
 bdgcfebic20p-ipn002.bluewin.ch
 be-110c.1199.zhbic20p-ipn002.bluewin.ch
 be-110c.1199.zhbic20p-isn001.bluewin.ch
+be-110c.1199.zhbic20p-isn002.bluewin.ch
 be10.i79zhb-005.bb.ip-plus.bluewin.ch
 be100.i69lss-025.bb.ip-plus.bluewin.ch
 be100.i79zhb-025.bb.ip-plus.bluewin.ch
@@ -905,6 +921,7 @@ be120-1101.ipc-lss690-m-pe.bluewin.ch
 be120-1101.ipc-zhb790-m-pe.bluewin.ch
 be120-1101.lssic20p-isn001.bluewin.ch
 be120-1101.lssic20p-isn002.bluewin.ch
+be120-1101.zhbic20p-isn001.bluewin.ch
 be120-1101a.ipc-zhb790-m-pe.bluewin.ch
 be120-1101a.lssic20p-isn001.bluewin.ch
 be120-1101a.lssic20p-isn002.bluewin.ch
@@ -963,6 +980,7 @@ be120.zhbic20p-isn001.bluewin.ch
 be120.zhbic20p-isn002.bluewin.ch
 be120a.1210.zhbic20p-isn002.bluewin.ch
 be120a.ipc-lss690-m-pe.bluewin.ch
+be120w.lssic20p-isn002.bluewin.ch
 be120w.zhbic20p-isn001.bluewin.ch
 be120w.zhbic20p-isn002.bluewin.ch
 be121-1001.ipc-lss690-m-pe-44.bluewin.ch
@@ -987,6 +1005,7 @@ be121-1210g.ipc-zhb790-m-pe.bluewin.ch
 be121-1211.ipc-lss790-m-pe.bluewin.ch
 be121-1211.ipc-zhb790-m-pe.bluewin.ch
 be121-1211a.ipc-lss790-m-pe.bluewin.ch
+be121-1211a.ipc-zhb790-m-pe.bluewin.ch
 be121.ipc-lss690-m-pe.bluewin.ch
 be121.ipc-zhb790-m-pe.bluewin.ch
 be12w.i62bsw-025.bb.ip-plus.bluewin.ch
@@ -1022,6 +1041,7 @@ be130-1303k.lssdz02p-rtdi02.bluewin.ch
 be130-1303k.lssic20p-ipn001.bluewin.ch
 be130-1391.lssdz02p-rtdi01.bluewin.ch
 be130-1391.zhbdz02p-rtdi02.bluewin.ch
+be130-1391.zhbic20p-ipn001.bluewin.ch
 be130-1391.zhbic20p-ipn002.bluewin.ch
 be130-1391a.lssdz02p-rtdi01.bluewin.ch
 be130-1391a.lssic20p-ipn001.bluewin.ch
@@ -1042,6 +1062,7 @@ be140-1301a.oltdz00p-rtdi01.bluewin.ch
 be140-1301a.zhbic20p-ipn002.bluewin.ch
 be140-1301k.oltdz00p-rtdi02.bluewin.ch
 be140-1302a.oltdz00p-rtdi01.bluewin.ch
+be140-1302a.oltdz00p-rtdi02.bluewin.ch
 be140-1302a.zhbic20p-ipn002.bluewin.ch
 be140-1303a.lssic20p-ipn001.bluewin.ch
 be140-1304a.lssic20p-ipn001.bluewin.ch
@@ -1075,6 +1096,7 @@ be200.ttcp-zhh-cp1-rttc02.bluewin.ch
 be200.zhbic20p-isn001.bluewin.ch
 be200.zhbic20p-isn002.bluewin.ch
 be200w.lssic20p-isn002.bluewin.ch
+be21-1110.lssic20p-ipn002.bluewin.ch
 be21-1110w.lssic20p-cgn001.bluewin.ch
 be21-1120.lssic20p-cgn001.bluewin.ch
 be21-1120.lssic20p-ipn002.bluewin.ch
@@ -1099,6 +1121,7 @@ be300-40.lssic20p-ipn001.bluewin.ch
 be300-40.zhbic20p-brd001.bluewin.ch
 be300-40.zhbic20p-ipn001.bluewin.ch
 be300-40k.lssic20p-brd001.bluewin.ch
+be300-40k.zhbic20p-ipn001.bluewin.ch
 be300-41.lssic20p-ipn001.bluewin.ch
 be300-41.zhbic20p-brd001.bluewin.ch
 be300-41.zhbic20p-ipn001.bluewin.ch
@@ -1174,8 +1197,10 @@ book.bluewin.ch
 bookmarks.bluewin.ch
 bookmarksa.bluewin.ch
 boreas.login-test.bluewin.ch
+botanicali.login-test.bluewin.ch
 brandyu.login-test.bluewin.ch
 breatheo.login-test.bluewin.ch
+brodi-shops.homepage.bluewin.ch
 bszukics.bluewin.ch
 bt.bluewin.ch
 bundle-ether100.lssmbbbp-msn001.bluewin.ch
@@ -1189,6 +1214,7 @@ bundle-ether100s.lssmbbbp-msn001.bluewin.ch
 bundle-ether1011.lssmbbbp-msn001.bluewin.ch
 bundle-ether1011.zhbmbbbp-msn001.bluewin.ch
 bundle-ether1012.zhbmbbbp-msn002.bluewin.ch
+bundle-ether1012w.zhbmbbbp-msn002.bluewin.ch
 bundle-ether1021w.lssmbbbp-msn001.bluewin.ch
 bundle-ether1021w.zhbmbbbp-msn001.bluewin.ch
 bundle-ether1022.zhbmbbbp-msn002.bluewin.ch
@@ -1200,6 +1226,7 @@ bundle-ether1032.zhbmbbbp-msn002.bluewin.ch
 bundle-ether1032w.zhbmbbbp-msn002.bluewin.ch
 bundle-ether1041.lssmbbbp-msn001.bluewin.ch
 bundle-ether1041.zhbmbbbp-msn001.bluewin.ch
+bundle-ether1041w.lssmbbbp-msn001.bluewin.ch
 bundle-ether1041w.zhbmbbbp-msn001.bluewin.ch
 bundle-ether1042.lssmbbbp-msn002.bluewin.ch
 bundle-ether1042.zhbmbbbp-msn002.bluewin.ch
@@ -1216,6 +1243,7 @@ bundle-ether112.zhbmsbbp-rtco01.bluewin.ch
 bundle-ether112u.lssmsbbp-rtco01.bluewin.ch
 bundle-ether112u.zhbmsbbp-rtco01.bluewin.ch
 bundle-ether120.zhbmbbbp-msn001.bluewin.ch
+bundle-ether120.zhbmbbbp-msn002.bluewin.ch
 bundle-ether120s.zhbmbbbp-msn001.bluewin.ch
 bundle-ether120s.zhbmbbbp-msn002.bluewin.ch
 bundle-ether141.zhbmbbbp-msn001.bluewin.ch
@@ -1227,6 +1255,7 @@ bundle-ether142u.lssmbbbp-msn002.bluewin.ch
 bundle-ether142u.zhbmbbbp-msn002.bluewin.ch
 bundle-ether150.lssmb00p-rtdi02.bluewin.ch
 bundle-ether150.lssmbbbp-msn001.bluewin.ch
+bundle-ether150.zhbmb00p-rtdi01.bluewin.ch
 bundle-ether150.zhbmb00p-rtdi02.bluewin.ch
 bundle-ether150u.lssmb00p-rtdi01.bluewin.ch
 bundle-ether150u.lssmb00p-rtdi02.bluewin.ch
@@ -1258,6 +1287,7 @@ bundle-ether200k.lssmbbbp-msn001.bluewin.ch
 bundle-ether200k.tmsb-lss-acc002.bluewin.ch
 bundle-ether200k.tmsb-zhb-acc001.bluewin.ch
 bundle-ether200k.tmsb-zhb-acc002.bluewin.ch
+bundle-ether200k.tmsb-zhb-acc004.bluewin.ch
 bundle-ether200k.zhbmbbbp-msn001.bluewin.ch
 bundle-ether2011.lssmbbbp-msn001.bluewin.ch
 bundle-ether2011.tmsb-lss-acc001.bluewin.ch
@@ -1280,6 +1310,7 @@ bundle-ether2021.zhbmbbbp-msn001.bluewin.ch
 bundle-ether2021w.lssmbbbp-msn001.bluewin.ch
 bundle-ether2021w.tmsb-lss-acc002.bluewin.ch
 bundle-ether2021w.tmsb-zhb-acc002.bluewin.ch
+bundle-ether2021w.zhbmbbbp-msn001.bluewin.ch
 bundle-ether2022.lssmbbbp-msn002.bluewin.ch
 bundle-ether2022.tmsb-lss-acc002.bluewin.ch
 bundle-ether2022.tmsb-zhb-acc002.bluewin.ch
@@ -1345,6 +1376,7 @@ bvi1492.oltdz00p-lbdi01.bluewin.ch
 bvi1494.oltdz00p-lbdi01.bluewin.ch
 bvi1494.oltdz00p-lbmwp2.bluewin.ch
 bvi1511.bluewin.ch
+bvi1511.zhhdz00p-lbpsp2.bluewin.ch
 bvi1526.oltdz00p-lbdi01.bluewin.ch
 bvi1542.zhhdz00p-lbmsp1.bluewin.ch
 bvi1542.zhhdz00p-lbmsp2.bluewin.ch
@@ -1557,6 +1589,7 @@ cia98zhh.bluewin.ch
 cia99zhb.bluewin.ch
 cia99zhh.bluewin.ch
 ciabidjan-102-181-254-69.customer.yoom5zhb.bluewin.ch
+cine.bluewin.ch
 cloud.cdn.bluewin.ch
 club.bluewin.ch
 cmgw.bluewin.ch
@@ -1661,6 +1694,7 @@ demoa.test.bluewin.ch
 demon.bluewin.ch
 dev.bluewin.ch
 dev.login-test.bluewin.ch
+dfb00c8a72c87f4f06c10340dd3b66cfc.rnas-dyn.bluewin.ch
 dhcp01.bluewin.ch
 dialin.bluewin.ch
 dkl.login-test.bluewin.ch
@@ -1837,6 +1871,7 @@ f1479.tzhhdz00p-lb000x.bluewin.ch
 f1479y.tzhhdz00p-lb000x.bluewin.ch
 f1480.tzhhdz00p-lb000x.bluewin.ch
 f1480y.tzhhdz00p-lb000x.bluewin.ch
+f1481y.tzhhdz00p-lb000x.bluewin.ch
 f1482.tzhhdz00p-lb000x.bluewin.ch
 f1482y.tzhhdz00p-lb000x.bluewin.ch
 f1484.tzhbdz20p-lb000x.bluewin.ch
@@ -1857,6 +1892,7 @@ f1493y.tzhhdz00p-lb000x.bluewin.ch
 f1494.tzhbdz20p-lb000x.bluewin.ch
 f1496.tzhhdz00p-lb000x.bluewin.ch
 f1496y.tzhbdz20p-lb000x.bluewin.ch
+f1496y.tzhhdz00p-lb000x.bluewin.ch
 f1497.tzhbdz20p-lb000x.bluewin.ch
 f1497.tzhhdz00p-lb000x.bluewin.ch
 f1497y.tzhhdz00p-lb000x.bluewin.ch
@@ -1878,6 +1914,7 @@ f1543.toltdz02p-lb000x.bluewin.ch
 f1544.tzhhdz02p-lb000x.bluewin.ch
 f1545.toltdz02p-lb000x.bluewin.ch
 f1546.tzhhdz02p-lb000x.bluewin.ch
+f1546y.tzhhdz02p-lb000x.bluewin.ch
 f1550.toltdz00p-lb000x.bluewin.ch
 f1550y.toltdz00p-lb000x.bluewin.ch
 f1559.tzhhdz00t-lb000x.bluewin.ch
@@ -1933,6 +1970,7 @@ ge0-1a.bwrtpras1zhb.bluewin.ch
 ge0-2.bwrtvpn1zhb.bluewin.ch
 ge0-2m.bwrtrip1zhb.bluewin.ch
 ge0-2o.bwrtrip1zhh.bluewin.ch
+ge0-2o.bwrtrip2zhh.bluewin.ch
 ge0-3.rbrt1zhb.bluewin.ch
 ge0-3.rbrt1zhh.bluewin.ch
 ge0-3.rbrt2zhb.bluewin.ch
@@ -2220,6 +2258,7 @@ loopback0.ipc-zbl536-r-mb-55.bluewin.ch
 loopback0.lssmb00p-cgn001.bluewin.ch
 loopback0.lssmb00p-cgn002.bluewin.ch
 loopback0.lssmb00p-rtdi01.bluewin.ch
+loopback0.lssmb00p-rtdi02.bluewin.ch
 loopback0.lssmbbbp-msn001.bluewin.ch
 loopback0.lssmbbbp-msn002.bluewin.ch
 loopback0.lssms00p-risg02.bluewin.ch
@@ -2375,6 +2414,7 @@ loopback787.lssmbbbp-msn001.bluewin.ch
 loopback787.lssmbbbp-msn002.bluewin.ch
 loopback788.lssmbbbp-msn001.bluewin.ch
 loopback788.lssmbbbp-msn002.bluewin.ch
+loopback788c.lssmbbbp-msn002.bluewin.ch
 loopback912.zhbmbbbp-msn001.bluewin.ch
 loopback912.zhbmbbbp-msn002.bluewin.ch
 loopback912c.zhbmbbbp-msn002.bluewin.ch
@@ -2462,6 +2502,7 @@ matcher.login-test.bluewin.ch
 matterhorn.bluewin.ch
 mbb1.bluewin.ch
 mc-lengnau.homepage.bluewin.ch
+mediaservere.testenv.bluewin.ch
 meppi.homepage.bluewin.ch
 metric.bluewin.ch
 mfwd.bluewin.ch
@@ -2513,6 +2554,7 @@ mprestgzhb.bluewin.ch
 mprestgzhh.bluewin.ch
 mprestgzhha.bluewin.ch
 mprezhb.bluewin.ch
+mprezhb.lb.bluewin.ch
 mprezhba.bluewin.ch
 mprezhh.bluewin.ch
 mprezhh.lb.bluewin.ch
@@ -2522,6 +2564,7 @@ msg005.bluewin.ch
 mtsn07.bluewin.ch
 mtsn08.bluewin.ch
 mtsn16.bluewin.ch
+mtsn19.bluewin.ch
 murisanders.homepage.bluewin.ch
 musigrep.homepage.bluewin.ch
 musiko.bluewin.ch
@@ -2540,6 +2583,7 @@ mxrest-v01.bluewin.ch
 mxrest-v02.bluewin.ch
 mxrest.bluewin.ch
 mxstg.bluewin.ch
+mxstga.bluewin.ch
 mxzhb.bluewin.ch
 mxzhb7.bluewin.ch
 mybalmer.homepage.bluewin.ch
@@ -2808,6 +2852,7 @@ oltdzmwp-mtsn11.bluewin.ch
 oltdzmwp-mtsn12.bluewin.ch
 oltdzmwp-mtsn12k.bluewin.ch
 oltdzmwp-mtsn13.bluewin.ch
+oltdzmwp-mtsn13k.bluewin.ch
 oltdzmwp-mtsn14.bluewin.ch
 oltdzmwp-mtsn15.bluewin.ch
 oltdzmwp-mtsn16.bluewin.ch
@@ -2949,6 +2994,7 @@ oltdzmwp-wtsn69k.bluewin.ch
 oltdzmwp-wtsn70.bluewin.ch
 oltdzmwp-wtsn71.bluewin.ch
 oltdzmwp-wtsn72.bluewin.ch
+oltdzmwp-wtsn72k.bluewin.ch
 oltdzmws-dvrc01.bluewin.ch
 oltdzmws-dvrc01k.bluewin.ch
 oltdzmws-dvrn01.bluewin.ch
@@ -3027,6 +3073,7 @@ oltdzpsp-hnvf01.bluewin.ch
 oltdzpsp-hnvf01k.bluewin.ch
 oltdzpsp-hnvf1s.bluewin.ch
 oltdzpsp-hnvf1sk.bluewin.ch
+oltdzpsp-nvrp01.bluewin.ch
 oltdzpsp-nvrp01k.bluewin.ch
 oltdzpsp-nvrp02.bluewin.ch
 oltdzpsp-nvrp02k.bluewin.ch
@@ -3165,6 +3212,7 @@ po1s.zhbic20p-vpn001.bluewin.ch
 po20.zhbdz09p-rtdi02.bluewin.ch
 po20k.zhbdz09p-rtdi02.bluewin.ch
 po20u.zhhdz09p-rtdi02.bluewin.ch
+po50u.oltdz09p-rtdi01.bluewin.ch
 po50u.zhhdz09p-rtdi01.bluewin.ch
 po60u.oltdz09p-rtdi02.bluewin.ch
 policy.bluewin.ch
@@ -3199,7 +3247,9 @@ port-channel141.lssmb00p-rtha01.bluewin.ch
 port-channel141.zhbmb00p-rtha01.bluewin.ch
 port-channel141u.lssmb00p-rtha01.bluewin.ch
 port-channel141u.zhbmb00p-rtha01.bluewin.ch
+port-channel142.lssmb00p-rtha01.bluewin.ch
 port-channel142.zhbmb00p-rtha01.bluewin.ch
+port-channel160.lssdz00p-rtdi02.bluewin.ch
 port-channel160.zhbdz02p-rtdi01.bluewin.ch
 port-channel160u.lssdz00p-rtdi01.bluewin.ch
 port-channel160u.zhbdz02p-rtdi01.bluewin.ch
@@ -3557,6 +3607,7 @@ s1570.tzhhdz00p-lb0004.bluewin.ch
 s1571.toltdz00p-lb0003.bluewin.ch
 s1571.toltdz00p-lb0004.bluewin.ch
 s1571y.toltdz00p-lb0003.bluewin.ch
+s1571y.toltdz00p-lb0004.bluewin.ch
 s1572.tzhhdz00p-lb0003.bluewin.ch
 s1572.tzhhdz00p-lb0004.bluewin.ch
 s1572y.tzhhdz00p-lb0004.bluewin.ch
@@ -3625,6 +3676,7 @@ samzhh.bluewin.ch
 samzhh9.sso.bluewin.ch
 sashnik.homepage.bluewin.ch
 sbpp03.bluewin.ch
+sbpp04.bluewin.ch
 scadvertising.bluewin.ch
 scbxlsspubmng01.bluewin.ch
 scbxlsspubmng01g.bluewin.ch
@@ -3633,6 +3685,7 @@ scbxlsspubvvg02.bluewin.ch
 scbxlsspubvvg02k.bluewin.ch
 scharfschuetzen.homepage.bluewin.ch
 sdt177zhb.bluewin.ch
+sdt177zhbk.bluewin.ch
 sdt177zhh.bluewin.ch
 sdt178zhb.bluewin.ch
 sdt178zhh.bluewin.ch
@@ -3731,6 +3784,7 @@ service.xtrazone.sso.bluewin.ch
 serviceo.xtrazone.sso.bluewin.ch
 servicepackage.bluewin.ch
 services.bluewin.ch
+servicese.bluewin.ch
 sesm-splashsite.bluewin.ch
 sesm-splashsite7.bluewin.ch
 shar-pei.homepage.bluewin.ch
@@ -3836,11 +3890,13 @@ stop-cns02s.bluewin.ch
 storemyr.homepage.bluewin.ch
 sunbbs.homepage.bluewin.ch
 sunnehof.homepage.bluewin.ch
+support-api.bluewin.ch
 support-stage.bluewin.ch
 support.bluewin.ch
 supportk.hptworkerdb01a.bluewin.ch
 supporty.hptworkerdb01b.bluewin.ch
 svlindeny.homepage.bluewin.ch
+swisscomonlineshop.bluewin.ch
 swisscomonlineshop.sso.bluewin.ch
 swisshp.homepage.bluewin.ch
 switchboard.bluewin.ch
@@ -3984,6 +4040,7 @@ tmsb-lss-acc004.bluewin.ch
 tmsb-lss-acc004m.bluewin.ch
 tmsb-zhb-acc001.bluewin.ch
 tmsb-zhb-acc002.bluewin.ch
+tmsb-zhb-acc002m.bluewin.ch
 tmsb-zhb-acc003m.bluewin.ch
 tmsb-zhb-acc004.bluewin.ch
 tmsb-zhb-acc004m.bluewin.ch
@@ -4021,6 +4078,7 @@ tvp1201zhh.bluewin.ch
 tvp1201zhha.bluewin.ch
 tvp1202olt.bluewin.ch
 tvp1202zhh.bluewin.ch
+tvp1202zhha.bluewin.ch
 tvp1203olt.bluewin.ch
 tvp1203olta.bluewin.ch
 tvp1204olt.bluewin.ch
@@ -4056,6 +4114,7 @@ tvp1216zhh.bluewin.ch
 tvp1216zhha.bluewin.ch
 tvp1217olt.bluewin.ch
 tvp1218zhha.bluewin.ch
+tvp1219olt.bluewin.ch
 tvp1219olta.bluewin.ch
 tvp1219zhb.bluewin.ch
 tvp1219zhh.bluewin.ch
@@ -4307,6 +4366,7 @@ tvp1286zhh.bluewin.ch
 tvp1287olt.bluewin.ch
 tvp1287zhb.bluewin.ch
 tvp1287zhba.bluewin.ch
+tvp1287zhha.bluewin.ch
 tvp1288olt.bluewin.ch
 tvp1288olta.bluewin.ch
 tvp1288zhb.bluewin.ch
@@ -4332,10 +4392,12 @@ tvp1293zhha.bluewin.ch
 tvp1294olta.bluewin.ch
 tvp1294zhb.bluewin.ch
 tvp1294zhh.bluewin.ch
+tvp1295zhb.bluewin.ch
 tvp1295zhba.bluewin.ch
 tvp1295zhh.bluewin.ch
 tvp1295zhha.bluewin.ch
 tvp1296olt.bluewin.ch
+tvp1296olta.bluewin.ch
 tvp1296zhba.bluewin.ch
 tvp1296zhh.bluewin.ch
 tvp1296zhha.bluewin.ch
@@ -4384,6 +4446,7 @@ tvp1314zhb.bluewin.ch
 tvp1314zhba.bluewin.ch
 tvp1314zhha.bluewin.ch
 tvp1315zhb.bluewin.ch
+tvp1315zhba.bluewin.ch
 tvp1315zhh.bluewin.ch
 tvp1316zhb.bluewin.ch
 tvp1316zhh.bluewin.ch
@@ -4402,6 +4465,7 @@ tvp1320zhha.bluewin.ch
 tvp1321zhb.bluewin.ch
 tvp1321zhba.bluewin.ch
 tvp1321zhha.bluewin.ch
+tvp1322zhb.bluewin.ch
 tvp1322zhba.bluewin.ch
 tvp1322zhh.bluewin.ch
 tvp1322zhha.bluewin.ch
@@ -4479,6 +4543,7 @@ tvp1352zhh.bluewin.ch
 tvp1352zhha.bluewin.ch
 tvp1353zhb.bluewin.ch
 tvp1353zhba.bluewin.ch
+tvp1353zhh.bluewin.ch
 tvp1353zhha.bluewin.ch
 tvp1354zhb.bluewin.ch
 tvp1354zhba.bluewin.ch
@@ -4488,6 +4553,7 @@ tvp1355zhh.bluewin.ch
 tvp1355zhha.bluewin.ch
 tvp1356zhb.bluewin.ch
 tvp1356zhba.bluewin.ch
+tvp1356zhh.bluewin.ch
 tvp1356zhha.bluewin.ch
 tvp1357zhb.bluewin.ch
 tvp1357zhba.bluewin.ch
@@ -4511,8 +4577,10 @@ tvp1364zhb.bluewin.ch
 tvp1364zhh.bluewin.ch
 tvp1365zhb.bluewin.ch
 tvp1365zhba.bluewin.ch
+tvp1365zhh.bluewin.ch
 tvp1366zhb.bluewin.ch
 tvp1366zhha.bluewin.ch
+tvp1367zhba.bluewin.ch
 tvp1367zhh.bluewin.ch
 tvp1367zhha.bluewin.ch
 tvp1368zhb.bluewin.ch
@@ -4560,6 +4628,7 @@ tvp1382zhh.bluewin.ch
 tvp1382zhha.bluewin.ch
 tvp1383zhb.bluewin.ch
 tvp1383zhba.bluewin.ch
+tvp1383zhh.bluewin.ch
 tvp1384zhba.bluewin.ch
 tvp1384zhh.bluewin.ch
 tvp1384zhha.bluewin.ch
@@ -4587,6 +4656,7 @@ tvp1394zhh.bluewin.ch
 tvp1394zhha.bluewin.ch
 tvp1395zhb.bluewin.ch
 tvp1395zhba.bluewin.ch
+tvp1395zhh.bluewin.ch
 tvp1395zhha.bluewin.ch
 tvp1396zhh.bluewin.ch
 tvp1397zhha.bluewin.ch
@@ -4711,6 +4781,7 @@ tvp1456zhha.bluewin.ch
 tvp1457zhb.bluewin.ch
 tvp1457zhha.bluewin.ch
 tvp1458zhh.bluewin.ch
+tvp1459zhb.bluewin.ch
 tvp1459zhba.bluewin.ch
 tvp1459zhh.bluewin.ch
 tvp1459zhha.bluewin.ch
@@ -4763,6 +4834,7 @@ tvp1478zhba.bluewin.ch
 tvp1478zhha.bluewin.ch
 tvp1479zhb.bluewin.ch
 tvp1479zhba.bluewin.ch
+tvp1479zhh.bluewin.ch
 tvp1479zhha.bluewin.ch
 tvp1480zhb.bluewin.ch
 tvp1480zhba.bluewin.ch
@@ -4772,8 +4844,10 @@ tvp1481zhb.bluewin.ch
 tvp1481zhba.bluewin.ch
 tvp1481zhh.bluewin.ch
 tvp1481zhha.bluewin.ch
+tvp1482zhb.bluewin.ch
 tvp1482zhba.bluewin.ch
 tvp1482zhh.bluewin.ch
+tvp1482zhha.bluewin.ch
 tvp1483zhba.bluewin.ch
 tvp1483zhha.bluewin.ch
 tvp1484zhha.bluewin.ch
@@ -4784,6 +4858,7 @@ tvp1486zhb.bluewin.ch
 tvp1486zhha.bluewin.ch
 tvp1487zhb.bluewin.ch
 tvp1487zhba.bluewin.ch
+tvp1487zhh.bluewin.ch
 tvp1488zhb.bluewin.ch
 tvp1488zhba.bluewin.ch
 tvp1489zhb.bluewin.ch
@@ -4799,6 +4874,7 @@ tvp1491zhba.bluewin.ch
 tvp1491zhh.bluewin.ch
 tvp1491zhha.bluewin.ch
 tvp1492zhba.bluewin.ch
+tvp1492zhha.bluewin.ch
 tvp1495zhb.bluewin.ch
 tvp1495zhba.bluewin.ch
 tvp1496zhb.bluewin.ch
@@ -4854,6 +4930,7 @@ tvp1516zhb.bluewin.ch
 tvp1516zhh.bluewin.ch
 tvp1516zhha.bluewin.ch
 tvp1517zhb.bluewin.ch
+tvp1517zhba.bluewin.ch
 tvp1517zhha.bluewin.ch
 tvp1518zhb.bluewin.ch
 tvp1518zhba.bluewin.ch
@@ -4896,6 +4973,7 @@ tvp1556zhb.bluewin.ch
 tvp1556zhh.bluewin.ch
 tvp1557zhb.bluewin.ch
 tvp1557zhh.bluewin.ch
+tvp1558zhba.bluewin.ch
 tvp1559zhb.bluewin.ch
 tvp1559zhba.bluewin.ch
 tvp1559zhh.bluewin.ch
@@ -4913,9 +4991,11 @@ tvp1563zhb.bluewin.ch
 tvp1563zhh.bluewin.ch
 tvp1563zhha.bluewin.ch
 tvp1564zhba.bluewin.ch
+tvp1564zhha.bluewin.ch
 tvp1565zhb.bluewin.ch
 tvp1565zhha.bluewin.ch
 tvp1566zhb.bluewin.ch
+tvp1566zhba.bluewin.ch
 tvp1566zhh.bluewin.ch
 tvp1566zhha.bluewin.ch
 tvp1567zhb.bluewin.ch
@@ -4985,6 +5065,7 @@ tvp1590zhh.bluewin.ch
 tvp1590zhha.bluewin.ch
 tvp1591zhb.bluewin.ch
 tvp1591zhba.bluewin.ch
+tvp1592zhb.bluewin.ch
 tvp1593zhb.bluewin.ch
 tvp1593zhba.bluewin.ch
 tvp1594zhb.bluewin.ch
@@ -5115,6 +5196,7 @@ tvs1234zhh.bluewin.ch
 tvs1234zhha.bluewin.ch
 tvs1235zhh.bluewin.ch
 tvs1235zhha.bluewin.ch
+tvs1237zhb.bluewin.ch
 tvs1237zhba.bluewin.ch
 tvs1238zhb.bluewin.ch
 tvs1238zhh.bluewin.ch
@@ -5152,6 +5234,7 @@ tzhbdz20p-lb000xy.bluewin.ch
 tzhbdz21t-lb0001.bluewin.ch
 tzhbdz21t-lb0001y.bluewin.ch
 tzhbdz21t-lb0002.bluewin.ch
+tzhbdz21t-lb0002y.bluewin.ch
 tzhbdz21t-lb000xy.bluewin.ch
 tzhbms60s-risg99.bluewin.ch
 tzhhap00t-lb0001y.bluewin.ch
@@ -5179,6 +5262,7 @@ vampire70m.homepage.bluewin.ch
 vasileft1k.zhhia00p-rtai01.bluewin.ch
 vasiright1a.zhhia00p-rtai01.bluewin.ch
 vasiright1k.zhbia10p-rtai01.bluewin.ch
+vasiright3.zhbia10p-rtai01.bluewin.ch
 vcp.bluewin.ch
 vcp.sso.bluewin.ch
 vcpint.bluewin.ch
@@ -5266,6 +5350,7 @@ vimdzcyp-jump02k.bluewin.ch
 vimdzcyp-sbx001.bluewin.ch
 vimdzcyp-sbx001k.bluewin.ch
 vimdzcyp-sbx002.bluewin.ch
+vimdzcyp-sbx002k.bluewin.ch
 vimdzcyp-spp001.bluewin.ch
 vimdzcyp-spp001k.bluewin.ch
 vimdzcyp-spp002.bluewin.ch
@@ -5323,6 +5408,7 @@ vimdzget-bouc10.bluewin.ch
 vimdzget-bouc10k.bluewin.ch
 vimdzget-cns001.bluewin.ch
 vimdzget-cqdz1t.bluewin.ch
+vimdzget-cqdz1tk.bluewin.ch
 vimdzget-cqdz1u.bluewin.ch
 vimdzget-datr11.bluewin.ch
 vimdzget-datr11k.bluewin.ch
@@ -5388,6 +5474,7 @@ vimdzget-gui001k.bluewin.ch
 vimdzget-gui002.bluewin.ch
 vimdzget-ha1011k.bluewin.ch
 vimdzget-hmtws1.bluewin.ch
+vimdzget-hmtws1k.bluewin.ch
 vimdzget-hmtws2.bluewin.ch
 vimdzget-hmtws3.bluewin.ch
 vimdzget-ipag01k.bluewin.ch
@@ -5475,6 +5562,7 @@ vimdzget-trws01k.bluewin.ch
 vimdzget-um0011.bluewin.ch
 vimdzget-um0011k.bluewin.ch
 vimdzget-um0012.bluewin.ch
+vimdzget-um0012k.bluewin.ch
 vimdzget-um1011.bluewin.ch
 vimdzget-um1012.bluewin.ch
 vimdzget-um1012k.bluewin.ch
@@ -5486,6 +5574,7 @@ vimdzget-us0011.bluewin.ch
 vimdzget-us1011.bluewin.ch
 vimdzget-us1011k.bluewin.ch
 vimdzget-us1012.bluewin.ch
+vimdzget-us1012k.bluewin.ch
 vimdzget-vrws01.bluewin.ch
 vimdzget-vrws01k.bluewin.ch
 vimdzget-wr1011.bluewin.ch
@@ -5534,6 +5623,7 @@ vimdzget-xs4013-tempk.bluewin.ch
 vimdzget-xs4013.bluewin.ch
 vimdzget-xs4014-temp.bluewin.ch
 vimdzget-xs4014.bluewin.ch
+vimdzget-xs4014u.bluewin.ch
 vimdzget-xs4015-temp.bluewin.ch
 vimdzget-xs4015-tempk.bluewin.ch
 vimdzget-xs4015.bluewin.ch
@@ -5570,6 +5660,7 @@ vimdzgey-xp0011.bluewin.ch
 vimdzgey-xp1011.bluewin.ch
 vimdzgey-xp1011k.bluewin.ch
 vimdzgey-xp1012k.bluewin.ch
+vimdzh.bluewin.ch
 vimdzhep-acol1p.bluewin.ch
 vimdzhep-acol1pk.bluewin.ch
 vimdzhep-aczh1p.bluewin.ch
@@ -5628,6 +5719,7 @@ vimdzhep-us3012.bluewin.ch
 vimdzhep-xb3011-upd.bluewin.ch
 vimdzhep-xb3011-upds.bluewin.ch
 vimdzhep-xb3011.bluewin.ch
+vimdzhep-xb3011k.bluewin.ch
 vimdzhep-xb3012-upd.bluewin.ch
 vimdzhep-xb3012-upds.bluewin.ch
 vimdzhep-xb3012.bluewin.ch
@@ -5641,6 +5733,7 @@ vimdzhep-xb3032-upds.bluewin.ch
 vimdzhep-xb3032.bluewin.ch
 vimdzhep-xc3011.bluewin.ch
 vimdzhep-xc3012.bluewin.ch
+vimdzhep-xc3012k.bluewin.ch
 vimdzhep-xd3011-upds.bluewin.ch
 vimdzhep-xd3011.bluewin.ch
 vimdzhep-xd3011k.bluewin.ch
@@ -5648,6 +5741,7 @@ vimdzhep-xd3012-upd.bluewin.ch
 vimdzhep-xd3012.bluewin.ch
 vimdzhep-xp3011-upd.bluewin.ch
 vimdzhep-xp3011.bluewin.ch
+vimdzhep-xp3012-upd.bluewin.ch
 vimdzhep-xp3012-upds.bluewin.ch
 vimdzhep-xp3012.bluewin.ch
 vimdzhmp-dcws01.bluewin.ch
@@ -5659,6 +5753,7 @@ vimdzhmp-hmpws1.bluewin.ch
 vimdzhmp-hmpws1k.bluewin.ch
 vimdzhmp-hmpws2.bluewin.ch
 vimdzhmp-hmpws3.bluewin.ch
+vimdzhmp-hmpws3k.bluewin.ch
 vimdzhms-hmsws1k.bluewin.ch
 vimdzmop-cdws01.bluewin.ch
 vimdzmop-cdws01k.bluewin.ch
@@ -5684,6 +5779,7 @@ vimdzmop-mdcz01.bluewin.ch
 vimdzmop-mdcz02.bluewin.ch
 vimdzmop-mdcz02k.bluewin.ch
 vimdzmop-mdcz03.bluewin.ch
+vimdzmop-mdcz03k.bluewin.ch
 vimdzmop-mife01k.bluewin.ch
 vimdzmop-mife02.bluewin.ch
 vimdzmop-mvws01.bluewin.ch
@@ -5741,7 +5837,9 @@ vimdzmsp-cmgw96k.bluewin.ch
 vimdzmsp-cmgw98.bluewin.ch
 vimdzmsp-cmgw98k.bluewin.ch
 vimdzmsp-cns001-tmp.bluewin.ch
+vimdzmsp-cns001-tmpk.bluewin.ch
 vimdzmsp-cns001.bluewin.ch
+vimdzmsp-cns001s.bluewin.ch
 vimdzmsp-cns002-tmp.bluewin.ch
 vimdzmsp-cns002.bluewin.ch
 vimdzmsp-cns002s.bluewin.ch
@@ -5832,6 +5930,7 @@ vimdzmsp-imap19.bluewin.ch
 vimdzmsp-imap20-tmp.bluewin.ch
 vimdzmsp-imap20-tmpk.bluewin.ch
 vimdzmsp-imap20.bluewin.ch
+vimdzmsp-imap20s.bluewin.ch
 vimdzmsp-imap21-tmp.bluewin.ch
 vimdzmsp-imap21.bluewin.ch
 vimdzmsp-imap22-tmp.bluewin.ch
@@ -5887,6 +5986,7 @@ vimdzmsp-mail04.bluewin.ch
 vimdzmsp-mail05-tmp.bluewin.ch
 vimdzmsp-mail05-tmpk.bluewin.ch
 vimdzmsp-mail05.bluewin.ch
+vimdzmsp-mail05s.bluewin.ch
 vimdzmsp-mail06-tmp.bluewin.ch
 vimdzmsp-mail06.bluewin.ch
 vimdzmsp-mail06s.bluewin.ch
@@ -5946,6 +6046,7 @@ vimdzmsp-mpre14-tmpk.bluewin.ch
 vimdzmsp-mpre14.bluewin.ch
 vimdzmsp-mpre15k.bluewin.ch
 vimdzmsp-mpre16.bluewin.ch
+vimdzmsp-mpre16k.bluewin.ch
 vimdzmsp-mpre91-tmpk.bluewin.ch
 vimdzmsp-mpre91.bluewin.ch
 vimdzmsp-mpre91s.bluewin.ch
@@ -6067,6 +6168,7 @@ vimdzmsp-pop302-tmpk.bluewin.ch
 vimdzmsp-pop302.bluewin.ch
 vimdzmsp-pop302s.bluewin.ch
 vimdzmsp-pop303-tmp.bluewin.ch
+vimdzmsp-pop303-tmpk.bluewin.ch
 vimdzmsp-pop303.bluewin.ch
 vimdzmsp-pop303s.bluewin.ch
 vimdzmsp-pop304-tmp.bluewin.ch
@@ -6200,6 +6302,7 @@ vimdzmsp-rich21.bluewin.ch
 vimdzmsp-rich22-tmp.bluewin.ch
 vimdzmsp-rich22-tmpk.bluewin.ch
 vimdzmsp-rich22.bluewin.ch
+vimdzmsp-rich22s.bluewin.ch
 vimdzmsp-rich23-tmp.bluewin.ch
 vimdzmsp-rich23.bluewin.ch
 vimdzmsp-rich24-tmp.bluewin.ch
@@ -6220,6 +6323,7 @@ vimdzmsp-rich28-tmpk.bluewin.ch
 vimdzmsp-rich28.bluewin.ch
 vimdzmsp-rich28s.bluewin.ch
 vimdzmsp-rich29-tmp.bluewin.ch
+vimdzmsp-rich29-tmpk.bluewin.ch
 vimdzmsp-rich29.bluewin.ch
 vimdzmsp-rich29s.bluewin.ch
 vimdzmsp-rich30-tmp.bluewin.ch
@@ -6317,6 +6421,7 @@ vimdzmsp-srel01.bluewin.ch
 vimdzmsp-srel02-tmp.bluewin.ch
 vimdzmsp-srel02-tmpk.bluewin.ch
 vimdzmsp-srel02.bluewin.ch
+vimdzmsp-srel02s.bluewin.ch
 vimdzmsp-srel03-tmp.bluewin.ch
 vimdzmsp-srel03.bluewin.ch
 vimdzmsp-srel03s.bluewin.ch
@@ -6353,6 +6458,7 @@ vimdzpsp-adfz01.bluewin.ch
 vimdzpsp-adfz01k.bluewin.ch
 vimdzpsp-adfz02k.bluewin.ch
 vimdzpsp-adfz03.bluewin.ch
+vimdzpsp-adfz03k.bluewin.ch
 vimdzpsp-adfz04.bluewin.ch
 vimdzpsp-adfz04k.bluewin.ch
 vimdzpsp-adsd01k.bluewin.ch
@@ -6406,6 +6512,7 @@ vimdzpsp-emvz02k.bluewin.ch
 vimdzpsp-epdo01.bluewin.ch
 vimdzpsp-epdz01.bluewin.ch
 vimdzpsp-epdz01k.bluewin.ch
+vimdzpsp-epdz02.bluewin.ch
 vimdzpsp-fupft1.bluewin.ch
 vimdzpsp-fupft1k.bluewin.ch
 vimdzpsp-git001.bluewin.ch
@@ -6418,6 +6525,7 @@ vimdzpsp-hrel02.bluewin.ch
 vimdzpsp-hrel02s.bluewin.ch
 vimdzpsp-hrel03-tmp.bluewin.ch
 vimdzpsp-hrel03.bluewin.ch
+vimdzpsp-hrel03s.bluewin.ch
 vimdzpsp-hrel04-tmp.bluewin.ch
 vimdzpsp-hrel04-tmpk.bluewin.ch
 vimdzpsp-hrel04.bluewin.ch
@@ -6464,12 +6572,14 @@ vimdzpsp-ptds01.bluewin.ch
 vimdzpsp-ptds02.bluewin.ch
 vimdzpsp-radf01.bluewin.ch
 vimdzpsp-radf02k.bluewin.ch
+vimdzpsp-radf03.bluewin.ch
 vimdzpsp-radf04.bluewin.ch
 vimdzpsp-radf05.bluewin.ch
 vimdzpsp-radf06.bluewin.ch
 vimdzpsp-radf07.bluewin.ch
 vimdzpsp-radf07k.bluewin.ch
 vimdzpsp-radf08k.bluewin.ch
+vimdzpsp-radf09.bluewin.ch
 vimdzpsp-radf10.bluewin.ch
 vimdzpsp-radf10k.bluewin.ch
 vimdzpsp-rncs01.bluewin.ch
@@ -6558,6 +6668,7 @@ vimdzpss-cnst02.bluewin.ch
 vimdzpss-cnst02k.bluewin.ch
 vimdzpss-cpdo1s.bluewin.ch
 vimdzpss-cpdo1sk.bluewin.ch
+vimdzpss-cpdo2s.bluewin.ch
 vimdzpss-cpdo2sk.bluewin.ch
 vimdzpss-cpdz1s.bluewin.ch
 vimdzpss-cpdz1sk.bluewin.ch
@@ -6571,6 +6682,7 @@ vimdzpss-emvz02.bluewin.ch
 vimdzpss-emvz02k.bluewin.ch
 vimdzpss-epdo1s.bluewin.ch
 vimdzpss-epdz1sk.bluewin.ch
+vimdzpss-epdz2s.bluewin.ch
 vimdzpss-epdz2sk.bluewin.ch
 vimdzpss-git01s.bluewin.ch
 vimdzpss-iceco2.bluewin.ch
@@ -6776,6 +6888,7 @@ vimdzxxx-um3041k.bluewin.ch
 vimdzxxx-um3042.bluewin.ch
 vimdzxxx-um3042k.bluewin.ch
 vimdzxxx-um3051.bluewin.ch
+vimdzxxx-um3051k.bluewin.ch
 vimdzxxx-um3052.bluewin.ch
 vimdzxxx-um3052k.bluewin.ch
 vimdzxxx-um3061.bluewin.ch
@@ -6826,6 +6939,7 @@ vimezmsp-mfwd01k.bluewin.ch
 vimezmsp-mfwd02.bluewin.ch
 vimezmsp-mfwd03.bluewin.ch
 vimezmsp-mfwd03k.bluewin.ch
+vimezmsp-mfwd04k.bluewin.ch
 vimezmsp-mllp01.bluewin.ch
 vimezmsp-mllp01k.bluewin.ch
 vimezmsp-mrel01.bluewin.ch
@@ -7002,6 +7116,7 @@ vip-4.olt-psp.bluewin.ch
 vip-4.stag-mop.bluewin.ch
 vip-4.zhh-mop.bluewin.ch
 vip-4.zhh-psp.bluewin.ch
+vip-4.zhhdzmop-cns01s.bluewin.ch
 vip-4.zhhdzmop-cns02s.bluewin.ch
 vip-4g.zhhdzmop-cns01s.bluewin.ch
 vip.login-test.bluewin.ch
@@ -7017,6 +7132,7 @@ vlan102.zhbmbbbp-rtac01.bluewin.ch
 vlan103.lssmbbbp-rtac01.bluewin.ch
 vlan103.zhbmbbbp-rtac01.bluewin.ch
 vlan104.lssmbbbp-rtac01.bluewin.ch
+vlan105.zhbmbbbp-rtac01.bluewin.ch
 vlan1777.lssmbbbp-rtac01.bluewin.ch
 vlan1777.zhbmbbbp-rtac01.bluewin.ch
 vlan1778.lssmbbbp-rtac01.bluewin.ch
@@ -7057,6 +7173,7 @@ webproxy.wireline.lss.bluewin.ch
 webproxy.wireline.zhb.bluewin.ch
 webproxye.wireline.zhb.bluewin.ch
 webproxyo.wireline.lss.bluewin.ch
+webservices.bluewin.ch
 wegmueller3.homepage.bluewin.ch
 wendepunkt.homepage.bluewin.ch
 wfbrunners.homepage.bluewin.ch
@@ -7144,10 +7261,12 @@ www.mx.bluewin.ch
 www.mxbw.bluewin.ch
 www.mxstg.bluewin.ch
 www.mypage.bluewin.ch
+www.oltdzmop-miomta.bluewin.ch
 www.pacp-front.bluewin.ch
 www.paws-front-s.bluewin.ch
 www.paws-front.bluewin.ch
 www.pedp.bluewin.ch
+www.pop3s.lb.bluewin.ch
 www.postmaster.bluewin.ch
 www.r.bluewin.ch
 www.rest-sonne.homepage.bluewin.ch
@@ -7219,6 +7338,7 @@ wwwe.rms.bluewin.ch
 wwwg.textarchiv.homepage.bluewin.ch
 wwwi.autodiscover.bluewin.ch
 wwwi.moni-christoph.homepage.bluewin.ch
+wwwi.qlvsjaguar.homepage.bluewin.ch
 wwwi.ssc.bluewin.ch
 wwwi.ystehle.homepage.bluewin.ch
 wwwm.bithandler.homepage.bluewin.ch
@@ -7341,6 +7461,7 @@ zhbdzget-paos2tk.bluewin.ch
 zhbdzget-papg1t.bluewin.ch
 zhbdzget-papx1t.bluewin.ch
 zhbdzget-papx2t.bluewin.ch
+zhbdzget-papx2tk.bluewin.ch
 zhbdzget-paws1t.bluewin.ch
 zhbdzget-paws1tk.bluewin.ch
 zhbdzget-prox01k.bluewin.ch
@@ -7368,6 +7489,7 @@ zhbdzget-pwrc02k.bluewin.ch
 zhbdzget-pwrw01.bluewin.ch
 zhbdzget-pwrw01k.bluewin.ch
 zhbdzget-radf51k.bluewin.ch
+zhbdzget-radf52.bluewin.ch
 zhbdzget-radf53.bluewin.ch
 zhbdzget-radf53k.bluewin.ch
 zhbdzget-radf54.bluewin.ch
@@ -7499,6 +7621,7 @@ zhbdzmsp-rich67k.bluewin.ch
 zhbdzmsp-rich91.bluewin.ch
 zhbdzmsp-rich93.bluewin.ch
 zhbdzmsp-rich95.bluewin.ch
+zhbdzmsp-rich95k.bluewin.ch
 zhbdzmsp-sbpp11k.bluewin.ch
 zhbdzmsp-sbpp13.bluewin.ch
 zhbdzmsp-sbpp13k.bluewin.ch
@@ -7531,6 +7654,7 @@ zhbdzpsp-gsdi01i.bluewin.ch
 zhbdzpsp-gsdi02.bluewin.ch
 zhbdzpsp-gsdi02k.bluewin.ch
 zhbdzpsp-hcin21.bluewin.ch
+zhbdzpsp-hcin21k.bluewin.ch
 zhbdzpsp-hcin23k.bluewin.ch
 zhbdzpsp-hrel11.bluewin.ch
 zhbdzpsp-hrel11k.bluewin.ch
@@ -7548,6 +7672,7 @@ zhbdzpsp-radf01k.bluewin.ch
 zhbdzpsp-radf03.bluewin.ch
 zhbdzpsp-radf04.bluewin.ch
 zhbdzpsp-radf04k.bluewin.ch
+zhbdzpsp-radf05k.bluewin.ch
 zhbdzpsp-rhesx1.bluewin.ch
 zhbdzpsp-samws1.bluewin.ch
 zhbdzpsp-samws3.bluewin.ch
@@ -7600,6 +7725,7 @@ zhbdztvt-wh1020k.bluewin.ch
 zhbdztvt-wh1022k.bluewin.ch
 zhbdztvt-wh1023.bluewin.ch
 zhbdztvt-wh1024.bluewin.ch
+zhbdztvt-wh1026k.bluewin.ch
 zhbdztvt-wh1027.bluewin.ch
 zhbdztvt-wh1028.bluewin.ch
 zhbdztvt-wh1029k.bluewin.ch
@@ -7616,9 +7742,11 @@ zhbdztvt-wh1035k.bluewin.ch
 zhbdztvt-wh1036k.bluewin.ch
 zhbdztvt-wh1037.bluewin.ch
 zhbdztvt-wh1040k.bluewin.ch
+zhbdztvt-wh1043.bluewin.ch
 zhbdztvt-wh1043k.bluewin.ch
 zhbdztvt-wh1044.bluewin.ch
 zhbdztvt-wh1044k.bluewin.ch
+zhbdztvt-wh1901.bluewin.ch
 zhbdztvt-wh1901k.bluewin.ch
 zhbdztvt-wh1902.bluewin.ch
 zhbdztvt-wh1903k.bluewin.ch
@@ -7631,6 +7759,7 @@ zhbia10p-adsl01k.bluewin.ch
 zhbia10p-adsl02.bluewin.ch
 zhbia10p-adsl02k.bluewin.ch
 zhbia10p-adsl03.bluewin.ch
+zhbia10p-adsl04.bluewin.ch
 zhbia10p-adsl04k.bluewin.ch
 zhbia10p-adsl05.bluewin.ch
 zhbia10p-adsl08k.bluewin.ch
@@ -7640,6 +7769,7 @@ zhbia10p-adsl11k.bluewin.ch
 zhbia10p-adsl12k.bluewin.ch
 zhbia10p-adsl13.bluewin.ch
 zhbia10p-adsl14.bluewin.ch
+zhbia10p-adsl15.bluewin.ch
 zhbia10p-adsl16.bluewin.ch
 zhbia10p-adsl16k.bluewin.ch
 zhbia10p-adsl17.bluewin.ch
@@ -7652,6 +7782,7 @@ zhbia10p-rtai01.bluewin.ch
 zhbia10p-rtdi01.bluewin.ch
 zhbia10p-rtdi02.bluewin.ch
 zhbia11p-rtdi01.bluewin.ch
+zhbia11p-rtdi02.bluewin.ch
 zhbia11p-rtdi02w.bluewin.ch
 zhbic20p-brd001.bluewin.ch
 zhbic20p-cgn001.bluewin.ch
@@ -7694,6 +7825,7 @@ zhh-vip-lb-vrws-sc.bluewin.ch
 zhhap00p-rtdi01.bluewin.ch
 zhhap00p-rtdi02.bluewin.ch
 zhhdz00p-gtmd03.bluewin.ch
+zhhdz00p-gtmd03o.bluewin.ch
 zhhdz00p-gtmd04.bluewin.ch
 zhhdz00p-gtmm03.bluewin.ch
 zhhdz00p-gtmm04.bluewin.ch
@@ -7843,6 +7975,7 @@ zhhdzmsp-mpre18k.bluewin.ch
 zhhdzmsp-mpre20k.bluewin.ch
 zhhdzmsp-mpre24.bluewin.ch
 zhhdzmsp-mpre26k.bluewin.ch
+zhhdzmsp-mpre92.bluewin.ch
 zhhdzmsp-mpre92k.bluewin.ch
 zhhdzmsp-mrel12.bluewin.ch
 zhhdzmsp-mrel12k.bluewin.ch
@@ -7889,6 +8022,7 @@ zhhdzmsp-rich18.bluewin.ch
 zhhdzmsp-rich18k.bluewin.ch
 zhhdzmsp-rich22k.bluewin.ch
 zhhdzmsp-rich26.bluewin.ch
+zhhdzmsp-rich26k.bluewin.ch
 zhhdzmsp-rich28.bluewin.ch
 zhhdzmsp-rich28k.bluewin.ch
 zhhdzmsp-rich30.bluewin.ch
@@ -7940,6 +8074,7 @@ zhhdzmsp-smtp14.bluewin.ch
 zhhdzmsp-smtp14k.bluewin.ch
 zhhdzmsp-smtp16.bluewin.ch
 zhhdzmsp-smtp16k.bluewin.ch
+zhhdzmsp-smtp18k.bluewin.ch
 zhhdzpap-block1.bluewin.ch
 zhhdzpap-block1k.bluewin.ch
 zhhdzpap-gsapp2k.bluewin.ch
@@ -7988,6 +8123,7 @@ zhhdzpsp-cnsv02.bluewin.ch
 zhhdzpsp-cnsv02k.bluewin.ch
 zhhdzpsp-eacp01k.bluewin.ch
 zhhdzpsp-eacp02.bluewin.ch
+zhhdzpsp-epdp01.bluewin.ch
 zhhdzpsp-ftp02.bluewin.ch
 zhhdzpsp-gsdi01.bluewin.ch
 zhhdzpsp-gsdi02.bluewin.ch
@@ -8182,6 +8318,7 @@ zhhdzssp-polm01k.bluewin.ch
 zhhdzssp-pprxv1.bluewin.ch
 zhhdztvp-ntp01.bluewin.ch
 zhhia00p-adsl08.bluewin.ch
+zhhia00p-adsl09.bluewin.ch
 zhhia00p-adsl09k.bluewin.ch
 zhhia00p-adsl10k.bluewin.ch
 zhhia00p-adsl11.bluewin.ch
@@ -8202,6 +8339,7 @@ zhhia00p-rtdi02.bluewin.ch
 zhhia01p-rtdi01.bluewin.ch
 zhhia01p-rtdi02.bluewin.ch
 zhhia01p-rtdi02w.bluewin.ch
+zhibohainan3yue30k.bocaiw-gsapp3.bluewin.ch
 zhtdz00t-rtdi01.bluewin.ch
 zhtdz00t-rtdi01y.bluewin.ch
 zhxdzvt-ug0003.bluewin.ch
