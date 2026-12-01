@@ -302,6 +302,7 @@ cloud.ajila.com
 cmmseddl.ajila.com
 cmmseddli.ajila.com
 co.in.ajila.com
+cockpit.ajila.com
 colorado.ajila.com
 com.ajila.com
 comcom.ajila.com
